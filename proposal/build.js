@@ -96,12 +96,12 @@ const cover = [
 const body = [
   // 1
   H1("1. Project Overview and Team"),
-  P("**KerjaNyata** is a mobile-first web application that lets owners of micro and small businesses (UMKM) near a campus post small, fixed-scope digital tasks from templates, such as a printed price list or a Google Maps listing. Campus-verified students complete them for a mandatory minimum fee. The owner confirms the result against an explicit rubric, and the student receives a public **verified proof card** that shows the work and the confirmation. The first version covers one campus area (around ITB, Bandung) and five task templates."),
+  P("**KerjaNyata** is a mobile-first web application that lets owners of micro and small businesses (UMKM) near a campus post small, fixed-scope digital tasks from templates, such as a printed price list or a Google Maps listing. Campus-verified students complete them for a mandatory minimum fee. The owner confirms the result against an explicit rubric, and the student receives a public **verified proof card** that shows the work and the confirmation. The first version covers one campus area (around Binus University, Jakarta) and five task templates."),
   ...T(["Member", "Role", "Main responsibilities in this project"], [
-    ["Ezra Mathias Haholongan Hutagaol", "[[ROLE]]", "[[RESPONSIBILITIES]]"],
-    ["Zaidan Ikram", "[[ROLE]]", "[[RESPONSIBILITIES]]"],
-    ["Dzawq Firas Sonojoyo", "[[ROLE]]", "[[RESPONSIBILITIES]]"],
-    ["Agra Raditya Bintang Tarigan", "[[ROLE]]", "[[RESPONSIBILITIES]]"],
+    ["Zaidan Ikram", "Tech Lead, Software Engineering", "Architecture, domain logic and prototype code; technical decisions"],
+    ["Agra Raditya Bintang Tarigan", "QA, Project Management", "Schedule and submission checklist; testing the prototype flows; coordinating validation"],
+    ["Ezra Mathias Haholongan Hutagaol", "Infrastructure", "Deployment and hosting, repository, planned database and storage setup"],
+    ["Dzawq Firas Sonojoyo", "UI/UX", "User flows, screen design and usability of the prototype"],
   ], [3000, 1700, 4372]),
 
   // 2
@@ -117,7 +117,7 @@ const body = [
     ["A 2022 Kemenkop UKM survey found only **20%** of UMKM had adopted digital technology; **30%** named limited resources as a barrier [2].", "Owners lack time and staff, not only devices."],
     ["**97%** of micro and ultra-micro owners already have a device, internet and social media, yet their e-commerce-use index scored only **20.50**, attributed to inadequate skills (n = 402) [3]. A separate survey of 206 UMKM cites limited knowledge (23.8%) and an unprepared workforce (19.9%) [3].", "The gap is skills and set-up, which students can supply."],
     ["Among Indonesian e-commerce businesses, **95.33%** sell through instant messaging and **33.29%** through social media; only **1.77%** have their own website [5], [6].", "Supports WhatsApp-catalog and Instagram templates instead of websites."],
-    ["West Java has the largest number of non-agricultural UMKM: **5.43 million (17.97%)** of 30.21 million nationally (end of 2025) [4].", "Large local market around Bandung campuses."],
+    ["West Java has the largest number of non-agricultural UMKM: **5.43 million (17.97%)** of 30.21 million nationally (end of 2025) [4].", "Large UMKM base; Greater Jakarta includes West Java cities (Bekasi, Depok, Bogor)."],
     ["In a field experiment with **952** novices on an online labor market, being hired and receiving a detailed public evaluation substantially improved their later employment; firms under-hire novices because first-job information is a public good [9]. An intermediary’s endorsement had a similar effect [10].", "Academic basis for the verified proof card and the campus-verification signal."],
     ["Open unemployment for ages 15–24 was **16.16%** in February 2025, the highest of any age group [11]; people aged 20–25 take **9–13 months** on average to enter work [12].", "Students need early, real work experience."],
     ["An established Indonesian design platform lists UMKM logo design and Instagram feed design from **Rp99,000** [7], [8].", "Anchors our minimum fees of Rp75,000–100,000 for beginners."],
@@ -140,7 +140,7 @@ const body = [
   P("We prepared an 8-question student survey (one-minute online form) and a 7-question conversation script for UMKM owners; both are in our validation kit. At the time of submission we did not yet have enough responses to report, so this proposal states **no primary figures** rather than present numbers we cannot stand behind. Our problem statement therefore rests on the published evidence in Section 2.2 and on the team observation below."),
   ]),
   B("**Team observation:** one member has handled digital work for a family-run small business since August, an example of owners relying on informal help from relatives; the same member opened a freelance marketplace profile in October 2026, where a new profile has no reviews for clients to judge. We report this as context, not as evidence of prevalence."),
-  P("**Still unknown:** how many UMKM around ITB lack a Google Business Profile, how much they would pay, and how many students already freelance. Structured interviews and a usability test before the Final (Section 9) address these gaps."),
+  P("**Still unknown:** how many UMKM around the Binus campus lack a Google Business Profile, how much they would pay, and how many students already freelance. Structured interviews and a usability test before the Final (Section 9) address these gaps."),
 
   // 3
   H1("3. Target Users and Existing Alternatives"),
@@ -213,10 +213,10 @@ const body = [
     ["**Tested**", "10 unit tests on the state machine and brief generator (fee below minimum, double claim, second revision, confirming with an unchecked required item, etc.); manual end-to-end walkthrough at 375, 768 and 1440 px width, locally and on the live deployment"],
   ], [2300, 6772]),
   ...T(["Member", "Contribution to the semifinal (fill in by each member)"], [
-    ["Ezra Mathias Haholongan Hutagaol", "[[CONTRIBUTION]]"],
-    ["Zaidan Ikram", "[[CONTRIBUTION]]"],
-    ["Dzawq Firas Sonojoyo", "[[CONTRIBUTION]]"],
-    ["Agra Raditya Bintang Tarigan", "[[CONTRIBUTION]]"],
+    ["Zaidan Ikram", "Led the technical design and built the prototype with AI assistance: domain core (task state machine, brief generator, 10 unit tests), owner and student flows, proof card; reviewed all generated code"],
+    ["Agra Raditya Bintang Tarigan", "Ran the semifinal schedule and submission checklist; tested the end-to-end flow on phone and desktop; coordinated the student survey and owner outreach"],
+    ["Ezra Mathias Haholongan Hutagaol", "Set up the GitHub repository and the live deployment (kerjanyata.vercel.app); prepared the target database, auth and storage architecture for the Final"],
+    ["Dzawq Firas Sonojoyo", "Designed the user flows and the demo storyboard in Figma; shaped the five task templates and the responsive phone and desktop layout"],
   ], [3000, 6072]),
   P("AI assistance used in this work is disclosed in the AI-use disclosure after the references."),
 
@@ -289,7 +289,12 @@ const back = [
   P("**Tool:** Claude (Anthropic), used through Claude Code. **Role:** helped draft project documents (product requirements, technical specification, survey and interview questions, this proposal’s first draft), summarise and check secondary sources, produce diagrams, and write parts of the prototype code. **Human responsibility:** the team chose the problem, scope, templates, fees and design decisions; ran the survey and interviews; reviewed, edited and tested all generated text and code; and is accountable for every claim in this proposal. The prototype itself contains no AI features. The same disclosure appears in the project README."),
   new Paragraph({ children: [new PageBreak()] }),
   H1("Appendix A. Signed Declaration of Originality"),
-  P("[[Insert the signed Declaration of Originality here, using the official committee template (scan or export to PDF).]]"),
+  new Paragraph({ alignment: AlignmentType.CENTER, spacing: { before: 120, after: 240 }, children: [new TextRun({ text: "Declaration of Originality", font: FONT, size: 26, bold: true })] }),
+  new Paragraph({ alignment: AlignmentType.JUSTIFIED, spacing: { after: 360, line: 276 }, children: [new TextRun({ font: FONT, size: 22, text: "I, the undersigned, as the Team Leader of Firas Suka Ninja, hereby declare on behalf of all registered team members that the project entitled “KerjaNyata: Verified Micro-Tasks Between Local UMKM and Student Freelancers”, submitted to STACK 2026 organized by GDGoC ITB, is our original work, developed specifically for this competition. We affirm that this project is not copied from, adapted from, or repackaged from any existing project or previous competition submission. All substantive aspects of the proposed solution and its development have been carried out by the registered team members. Any third-party resources, including frameworks, libraries, APIs, datasets, or general-purpose templates, have been used with appropriate permissions and acknowledgments. Furthermore, any material AI assistance has been properly disclosed in the proposal and product README, including the tools used and their respective roles. We also confirm that all information regarding research, testing, development progress, and individual contributions is presented accurately and truthfully." })] }),
+  P("Jakarta, 30 November 2026"),
+  P("Team Leader,"),
+  new Paragraph({ spacing: { before: 1400 }, children: [new TextRun({ text: "Zaidan Ikram", font: FONT, size: 22 })] }),
+  P("[Student ID] – Binus University"),
 ];
 
 // ---------- document ----------

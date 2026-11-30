@@ -82,10 +82,10 @@ After the competition: 4-week pilot with 3–5 UMKM (original plan weeks 4–7),
 ## Team roles (fill in — must reflect real contributions)
 | Member | Role | Contributions to the semifinal |
 |---|---|---|
-| Ezra Mathias Haholongan Hutagaol | [ROLE] | [CONTRIBUTION] |
-| Zaidan Ikram | [ROLE] | [CONTRIBUTION] |
-| Dzawq Firas Sonojoyo | [ROLE] | [CONTRIBUTION] |
-| Agra Raditya Bintang Tarigan | [ROLE] | [CONTRIBUTION] |
+| Zaidan Ikram | Tech Lead, Software Engineering | Technical design; prototype (domain core, 10 unit tests, flows, proof card) built with AI assistance; code review |
+| Agra Raditya Bintang Tarigan | QA, Project Management | Schedule and checklist; end-to-end testing on phone and desktop; survey and owner outreach |
+| Ezra Mathias Haholongan Hutagaol | Infrastructure | GitHub repo and live deployment; target Supabase architecture |
+| Dzawq Firas Sonojoyo | UI/UX | User flows and Figma demo storyboard; templates; responsive layout |
 
 ## AI-use disclosure (draft, for proposal & README)
 Claude (Anthropic), used through Claude Code, helped draft project documents (PRD, technical spec, survey questions), summarise secondary research, and write parts of the prototype code. The team chose the problem, the scope, the templates and fees, ran the survey and interviews, reviewed and edited all generated text and code, and is responsible for every decision. The prototype itself uses no AI.

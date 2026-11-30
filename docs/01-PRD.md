@@ -30,7 +30,7 @@
 | **Bu Sari** (UMKM owner) | Runs a food stall near campus, 2 staff, uses WhatsApp daily, no one handles "digital" | "Get a clean printed price list and appear on Google Maps without spending much or babysitting someone." | Agency quotes are high; nephew helps but is unreliable; does not know what to ask for | Predictable fixed price, clear checklist, pays only after confirming |
 | **Dimas** (student contributor) | 2nd-year student, can use Canva/Figma, zero client history | "Get my first real paid client and something I can show the next client." | No reviews, competes with seniors on price, vague briefs, fear of not being paid | Clear brief, guaranteed minimum fee, a public verified proof card |
 
-Primary scope: **one campus area** (around ITB, Bandung ⚠️ ASSUMPTION: configurable) and **five task templates**.
+Primary scope: **one campus area** (around Binus University, Jakarta; configurable) and **five task templates**.
 
 ## 3. Goals and non-goals
 

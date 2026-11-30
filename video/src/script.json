@@ -1,0 +1,12 @@
+[
+  { "id": "intro", "scene": "intro", "text": "Hi, we're Firas Suka Ninja: Zaidan, Agra, Ezra and Firas. This is KerjaNyata: verified micro-tasks between small businesses and student freelancers." },
+  { "id": "problem1", "scene": "problem", "text": "Small businesses near campus need simple digital work, like a price list, a poster or a Google Maps listing. Agencies cost too much, and strangers are hard to trust." },
+  { "id": "problem2", "scene": "problem", "text": "Students have the skills, but no track record. In our quick survey, nine of twelve students had never been paid by a client they didn't already know." },
+  { "id": "solution", "scene": "solution", "text": "KerjaNyata turns that work into small, fixed-scope tasks. The owner picks a template and gets a ready brief, with clear criteria and a minimum fee. A campus-verified student claims and delivers it. The owner confirms against a rubric, and the student earns a public proof card." },
+  { "id": "demoA", "scene": "demoA", "text": "Here's our working prototype. Bu Sari picks a printed price list and types her menu, and the brief updates live. A fee below the minimum is rejected, so she sets a fair one and posts." },
+  { "id": "demoB", "scene": "demoB", "text": "Dimas, a second-year student, finds the task, claims it, and submits his design." },
+  { "id": "demoC", "scene": "demoC", "text": "Bu Sari ticks every required criterion, confirms the work, and marks it paid." },
+  { "id": "demoD", "scene": "demoD", "text": "Dimas now has a verified proof card for his next client." },
+  { "id": "status", "scene": "status", "text": "Working today: templates, briefs, claiming, submission, rubric review and proof cards, live on the web. Login, uploads and payment are still simulated. Next: campus-email login with Supabase, and a pilot with three to five local businesses." },
+  { "id": "outro", "scene": "outro", "text": "KerjaNyata. Small tasks, real clients, proof that counts." }
+]

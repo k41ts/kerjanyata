@@ -1,0 +1,23 @@
+{
+  "name": "kerjanyata-video",
+  "private": true,
+  "scripts": {
+    "record": "node record.js",
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts KerjaNyata out/kerjanyata-video.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.547",
+    "@remotion/google-fonts": "^4.0.547",
+    "@remotion/media-utils": "^4.0.547",
+    "@types/react": "^19.3.3",
+    "puppeteer-core": "^25.19.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.547",
+    "typescript": "^7.0.2"
+  },
+  "allowScripts": {
+    "esbuild@0.28.1": true
+  }
+}

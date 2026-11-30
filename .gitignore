@@ -30,3 +30,11 @@ Thumbs.db
 *.log
 npm-debug.log*
 preview/
+
+# Video build output
+video/out/
+
+# Signed proposal, NIM and team voice recordings stay local (public repo)
+submission/
+proposal/declaration/
+video/public/voice/*.wav
